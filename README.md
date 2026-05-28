@@ -1,16 +1,12 @@
 # OpenSpecPalm
 
-> **Open-set cross-spectral palmprint recognition with foundation-model adaptation**
-> DINOv2 ViT-B/14 (frozen) + LoRA + APA + Cross-Spectral Contrastive (CSC).
-> Only ~1.30% of the parameters are trainable.
-
 ## Abstract
 
 Cross-spectral palmprint recognition is fundamentally an open-set fine-grained representation problem in which identity must remain stable across drastically different physical sensing mechanisms: visible light records surface lines and creases, whereas near-infrared (NIR) imaging exposes subcutaneous vein patterns, often making cross-spectral observations of the same palm more dissimilar than impostor pairs within a single spectrum. Existing VIS–NIR methods, typically trained from scratch on small multispectral corpora, lack a reusable spectrum-robust visual prior, supervise the open-set descriptor only indirectly, and underuse the strongest available cue, namely synchronous multi-wavelength captures of the same hand.
 
 We recast this task as a foundation-model adaptation problem and propose **OpenSpecPalm (OSPalm)**, a spectrum-invariant descriptor learning framework. OSPalm keeps a DINOv2 ViT backbone frozen to preserve its transferable visual prior and adapts it through three coordinated mechanisms: (i) Rank-8 LoRA adapters that inject palmprint-specific ridge, crease and vein sensitivity; (ii) an Angular Palmprint Alignment (APA) head that replaces point prototypes with batch-estimated hyperspherical identity hulls, directly optimizing the cosine geometry used at open-set matching; and (iii) a Cross-Spectral Contrastive (CSC) objective that turns synchronous multispectral acquisition into explicit invariance supervision.
 
-By updating only **1.30%** of model parameters, OSPalm attains **90.37%** and **96.70%** mean Rank-1 on CASIA-MS-PalmprintV1 and PolyU-HS, reaches near-ceiling **99.48%** Rank-1 on PolyU-MS after B/G/R/NIR fusion, and transfers to unseen datasets without target-domain fine-tuning, demonstrating that acquisition-structured adaptation of a self-supervised vision foundation model outperforms training dedicated recognizers from scratch on small cross-spectral biometric corpora. Code is available at [https://github.com/PC1-99/OpenSpecPalm](https://github.com/PC1-99/OpenSpecPalm).
+By updating only **1.30%** of model parameters, OSPalm attains **90.37%** and **96.70%** mean Rank-1 on CASIA-MS-PalmprintV1 and PolyU-HS, reaches near-ceiling **99.48%** Rank-1 on PolyU-MS after B/G/R/NIR fusion, and transfers to unseen datasets without target-domain fine-tuning, demonstrating that acquisition-structured adaptation of a self-supervised vision foundation model outperforms training dedicated recognizers from scratch on small cross-spectral biometric corpora.
 
 **Index Terms** — Cross-spectral image representation, palmprint recognition, vision foundation models, low-rank adaptation, contrastive learning, open-set evaluation.
 
