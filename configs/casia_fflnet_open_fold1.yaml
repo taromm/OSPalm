@@ -1,0 +1,63 @@
+seed: 42
+
+# FFLNet-style CASIA-MS-PalmprintV1 open-set fold 1 (seed 42).
+# See configs/casia_fflnet_open_fold0.yaml for protocol details.
+data:
+  root: /data/home/haixiaogao/CASIA_ROI
+  splits_dir: ./splits_casia_fflnet_open_fold1
+  spectra: [460, 630, 700, 850, 940, WHT]
+  img_size: 518
+  num_workers: 8
+  val_gallery_idxs: [1, 2, 3, 4, 5]
+  val_probe_idxs: [6]
+
+model:
+  backbone: vit_base_patch14_dinov2.lvd142m
+  pretrained: true
+  freeze_backbone: true
+  proj_dim: 128
+  lora:
+    enable: true
+    rank: 8
+    alpha: 16
+    dropout: 0.0
+
+loss:
+  apa_s: 30.0
+  apa_m: 0.5
+  apa_eta: 1.0
+  apa_tau_r: 0.05
+  hull_weight: 0.1
+  hull_s: 30.0
+  hull_m: 0.5
+  hull_eta: 1.0
+  hull_tau_r: 0.05
+  xspec_weight: 1.0
+  xspec_temperature: 0.1
+  xspec_strict_pair: true
+
+train:
+  epochs: 60
+  ids_per_batch: 16
+  samples_per_id: 4
+  spectrum_aware_sampler: true
+  steps_per_epoch: null
+  optimizer: adamw
+  lr_lora: 1.0e-4
+  lr_head: 1.0e-3
+  weight_decay: 0.05
+  warmup_epochs: 3
+  scheduler: cosine
+  amp: false
+  amp_dtype: bfloat16
+  grad_clip: 1.0
+  log_interval: 10
+  val_interval: 30
+  find_unused_parameters: false
+
+eval:
+  protocol: B
+  batch_size: 64
+
+output_dir: ./train_log
+exp_name: casia_fflnet_open_fold1_dinov2b

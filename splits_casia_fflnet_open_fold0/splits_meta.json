@@ -1,0 +1,15 @@
+{
+  "dataset": "CASIA-MS-PalmprintV1",
+  "protocol": "FFLNet-style open-set",
+  "root": "/data/home/haixiaogao/CASIA_ROI",
+  "reference_spectrum": "460",
+  "seed": 42,
+  "fold": 0,
+  "n_folds": 5,
+  "counts": {
+    "train": 160,
+    "val": 40,
+    "test": 40
+  },
+  "note": "Open-set uses one 80/20 identity-disjoint fold; val duplicates test to avoid train-identity leakage."
+}

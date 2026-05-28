@@ -1,0 +1,162 @@
+[
+  {
+    "hand": "l",
+    "pid": 5
+  },
+  {
+    "hand": "l",
+    "pid": 19
+  },
+  {
+    "hand": "l",
+    "pid": 22
+  },
+  {
+    "hand": "l",
+    "pid": 28
+  },
+  {
+    "hand": "l",
+    "pid": 30
+  },
+  {
+    "hand": "l",
+    "pid": 34
+  },
+  {
+    "hand": "l",
+    "pid": 35
+  },
+  {
+    "hand": "l",
+    "pid": 49
+  },
+  {
+    "hand": "l",
+    "pid": 52
+  },
+  {
+    "hand": "l",
+    "pid": 64
+  },
+  {
+    "hand": "l",
+    "pid": 73
+  },
+  {
+    "hand": "l",
+    "pid": 84
+  },
+  {
+    "hand": "l",
+    "pid": 86
+  },
+  {
+    "hand": "l",
+    "pid": 99
+  },
+  {
+    "hand": "l",
+    "pid": 100
+  },
+  {
+    "hand": "r",
+    "pid": 1
+  },
+  {
+    "hand": "r",
+    "pid": 10
+  },
+  {
+    "hand": "r",
+    "pid": 13
+  },
+  {
+    "hand": "r",
+    "pid": 19
+  },
+  {
+    "hand": "r",
+    "pid": 21
+  },
+  {
+    "hand": "r",
+    "pid": 24
+  },
+  {
+    "hand": "r",
+    "pid": 25
+  },
+  {
+    "hand": "r",
+    "pid": 28
+  },
+  {
+    "hand": "r",
+    "pid": 32
+  },
+  {
+    "hand": "r",
+    "pid": 33
+  },
+  {
+    "hand": "r",
+    "pid": 34
+  },
+  {
+    "hand": "r",
+    "pid": 35
+  },
+  {
+    "hand": "r",
+    "pid": 39
+  },
+  {
+    "hand": "r",
+    "pid": 41
+  },
+  {
+    "hand": "r",
+    "pid": 43
+  },
+  {
+    "hand": "r",
+    "pid": 49
+  },
+  {
+    "hand": "r",
+    "pid": 50
+  },
+  {
+    "hand": "r",
+    "pid": 56
+  },
+  {
+    "hand": "r",
+    "pid": 70
+  },
+  {
+    "hand": "r",
+    "pid": 75
+  },
+  {
+    "hand": "r",
+    "pid": 76
+  },
+  {
+    "hand": "r",
+    "pid": 79
+  },
+  {
+    "hand": "r",
+    "pid": 84
+  },
+  {
+    "hand": "r",
+    "pid": 85
+  },
+  {
+    "hand": "r",
+    "pid": 99
+  }
+]
